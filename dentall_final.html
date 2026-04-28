@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DENTALL Super Soft — Cardiac & Diabetic Care Brush</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --crimson:#C8102E;
+  --crimson-dark:#9B0B22;
+  --crimson-deep:#6B0718;
+  --crimson-light:#E84060;
+  --crimson-pale:#FBEAED;
+  --crimson-muted:rgba(200,16,46,0.08);
+  --rose:#C2185B;
+  --rose-deep:#880E4F;
+  --rose-pale:#FCE4EC;
+  --teal:#00ACC1;
+  --teal-deep:#006064;
+  --teal-pale:#E0F7FA;
+  --white:#FFFFFF;
+  --offwhite:#FAFAFA;
+  --light-gray:#F2F2F4;
+  --mid-gray:#E8E8EC;
+  --text-dark:#111118;
+  --text-mid:#44444E;
+  --text-light:#888896;
+  --gold:#C9A84C;
+  --mid:#555;
+  --border:rgba(0,0,0,.07);
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'Outfit',sans-serif;
+  --shadow-rose:0 20px 60px rgba(200,16,46,.22);
+}
+html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--text-dark);font-family:var(--sans);font-weight:300;overflow-x:hidden;cursor:none}
+
+/* ── CURSOR ── */
+#cursor{position:fixed;width:10px;height:10px;background:var(--crimson);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:width .2s,height .2s,background .3s}
+#cursor-ring{position:fixed;width:34px;height:34px;border:1.5px solid rgba(200,16,46,.35);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:left .1s ease,top .1s ease}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;width:100%;z-index:400;padding:1.2rem 5rem;display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.93);backdrop-filter:blur(16px);border-bottom:1px solid var(--mid-gray);transition:box-shadow .3s}
+.logo{font-family:var(--serif);font-size:1.55rem;font-weight:700;letter-spacing:.08em;color:var(--crimson)}
+.nav-links-wrap{display:flex;gap:2.5rem;align-items:center}
+.nav-links-wrap a{color:var(--text-mid);text-decoration:none;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500;transition:color .3s}
+.nav-links-wrap a:hover{color:var(--crimson)}
+.nav-cta{background:var(--crimson);color:#fff;border:none;padding:.65rem 1.8rem;font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;cursor:none;transition:background .3s,transform .2s;border-radius:2px}
+.nav-cta:hover{background:var(--crimson-dark);transform:translateY(-1px)}
+.cart-wrap{position:relative}
+.nav-cart-btn{position:relative;background:var(--crimson);color:#fff;border:none;padding:.6rem 1.4rem;border-radius:4px;font-family:var(--sans);font-size:.62rem;font-weight:400;letter-spacing:.18em;text-transform:uppercase;cursor:none;transition:all .3s}
+.nav-cart-btn:hover{background:var(--crimson-dark);transform:translateY(-1px)}
+.c-badge{position:absolute;top:-7px;right:-7px;width:18px;height:18px;border-radius:50%;background:var(--teal);color:#fff;font-size:.55rem;font-weight:500;display:flex;align-items:center;justify-content:center}
+
+/* ══════════════════════════════════════
+   SECTION 1 — HERO (from landing_page)
+══════════════════════════════════════ */
+#hero{
+  min-height:100vh;
+  display:grid;grid-template-columns:1fr 1fr;
+  align-items:center;
+  padding:8rem 5rem 4rem;
+  position:relative;overflow:hidden;
+  background:var(--white);
+}
+.hero-bg-shape{
+  position:absolute;right:-5%;top:0;
+  width:55%;height:100%;
+  background:linear-gradient(135deg,var(--crimson-pale) 0%,#fff 70%);
+  clip-path:polygon(15% 0%,100% 0%,100% 100%,0% 100%);
+  z-index:0;
+}
+.hero-content{position:relative;z-index:2;padding-right:3rem}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.6rem;
+  font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;
+  color:var(--crimson);font-weight:600;margin-bottom:1.5rem;
+}
+.hero-tag::before{content:'';display:block;width:32px;height:2px;background:var(--crimson)}
+.hero-h1{
+  font-family:var(--serif);
+  font-size:clamp(3.2rem,5.5vw,6rem);
+  font-weight:700;line-height:1.0;
+  letter-spacing:-.02em;color:var(--text-dark);margin-bottom:1.5rem;
+}
+.hero-h1 em{color:var(--crimson);font-style:italic}
+.hero-sub{font-size:1.05rem;color:var(--text-mid);line-height:1.75;max-width:440px;margin-bottom:2.5rem;font-weight:300}
+.hero-ctas{display:flex;gap:1rem;align-items:center}
+.btn-primary{
+  background:var(--crimson);color:#fff;border:none;
+  padding:1rem 2.5rem;font-family:var(--sans);
+  font-size:.88rem;font-weight:600;letter-spacing:.08em;
+  text-transform:uppercase;cursor:none;transition:all .3s;border-radius:2px;
+}
+.btn-primary:hover{background:var(--crimson-dark);transform:translateY(-2px);box-shadow:0 12px 30px rgba(200,16,46,.25)}
+.btn-ghost{
+  background:transparent;border:1.5px solid var(--crimson);
+  color:var(--crimson);padding:1rem 2.5rem;
+  font-family:var(--sans);font-size:.88rem;font-weight:500;letter-spacing:.08em;
+  text-transform:uppercase;cursor:none;transition:all .3s;border-radius:2px;
+}
+.btn-ghost:hover{background:var(--crimson-pale)}
+.hero-image-wrap{position:relative;z-index:2;display:flex;justify-content:center;align-items:center}
+.hero-img{
+  width:300px;
+  filter:drop-shadow(0 24px 60px rgba(200,16,46,.18));
+  animation:float-hero 4s ease-in-out infinite;
+}
+@keyframes float-hero{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+.hero-badge{
+  position:absolute;bottom:2rem;left:1rem;
+  background:#fff;border:1px solid var(--mid-gray);
+  border-radius:12px;padding:.9rem 1.2rem;
+  display:flex;align-items:center;gap:.7rem;
+  box-shadow:0 8px 30px rgba(0,0,0,.08);
+}
+.badge-icon{font-size:1.4rem}
+.badge-label{font-size:.7rem;color:var(--text-light);text-transform:uppercase;letter-spacing:.1em}
+.badge-val{font-size:.95rem;font-weight:600;color:var(--text-dark)}
+.scroll-hint{
+  position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:.5rem;
+  color:var(--text-light);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;
+  animation:bob 2.5s ease-in-out infinite;
+}
+.scroll-hint::after{content:'';display:block;width:1px;height:40px;background:linear-gradient(to bottom,var(--crimson),transparent);animation:grow-line 2.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
+@keyframes grow-line{0%,100%{opacity:.3;height:28px}50%{opacity:1;height:44px}}
+
+/* ══════════════════════════════════════
+   SECTION 2 — 3D SCROLL STAGE (from landing_page)
+══════════════════════════════════════ */
+#scroll-stage{position:relative;height:600vh;background:var(--white)}
+#sticky-canvas{
+  position:sticky;top:0;height:100vh;width:100%;
+  display:flex;align-items:center;justify-content:center;
+  overflow:hidden;background:var(--white);
+}
+#brush-scene{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+#brush-wrapper{position:relative;transform-origin:center center}
+#brush-img{
+  width:220px;
+  filter:drop-shadow(0 30px 60px rgba(200,16,46,.16));
+}
+.img-highlight{
+  position:absolute;border-radius:50%;
+  border:2px solid var(--crimson);
+  opacity:0;pointer-events:none;transition:opacity .5s;
+  animation:ring-pulse 2.2s ease-in-out infinite;
+}
+@keyframes ring-pulse{
+  0%,100%{box-shadow:0 0 0 0 rgba(200,16,46,.25)}
+  50%{box-shadow:0 0 0 10px rgba(200,16,46,0)}
+}
+.img-highlight.active{opacity:1}
+
+/* Feature panels */
+.feature-panel{
+  position:absolute;width:270px;
+  opacity:0;transition:opacity .6s ease,transform .6s ease;
+  pointer-events:none;transform:translateY(12px);
+}
+.feature-panel.left{right:calc(50% + 200px);text-align:right}
+.feature-panel.right{left:calc(50% + 200px)}
+.feature-panel.visible{opacity:1;transform:translateY(0)}
+.fp-tag{font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;color:var(--crimson);margin-bottom:.4rem;font-weight:600}
+.fp-title{font-family:var(--serif);font-size:1.7rem;font-weight:700;color:var(--text-dark);line-height:1.15;margin-bottom:.6rem}
+.fp-desc{font-size:.82rem;color:var(--text-mid);line-height:1.7;font-weight:300}
+.fp-line{
+  position:absolute;top:34px;height:1px;
+  background:var(--crimson);opacity:0;
+  transition:opacity .6s,width .6s;width:0;
+}
+.feature-panel.left .fp-line{left:100%;background:linear-gradient(to right,transparent,var(--crimson))}
+.feature-panel.right .fp-line{right:100%;background:linear-gradient(to left,transparent,var(--crimson))}
+.feature-panel.visible .fp-line{opacity:1;width:70px}
+
+/* Phase label */
+#phase-label{
+  position:absolute;bottom:8vh;left:50%;transform:translateX(-50%);
+  text-align:center;opacity:0;transition:opacity .5s;
+}
+#phase-label.visible{opacity:1}
+.pl-step{font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--crimson);font-weight:600;margin-bottom:.2rem}
+.pl-name{font-family:var(--serif);font-size:1.9rem;font-weight:400;color:var(--text-dark)}
+
+/* Progress dots */
+#progress-dots{
+  position:fixed;right:2.5rem;top:50%;transform:translateY(-50%);
+  display:flex;flex-direction:column;gap:.7rem;z-index:50;
+}
+.dot{width:6px;height:6px;border-radius:50%;border:1.5px solid var(--text-light);transition:all .3s;cursor:none}
+.dot.active{background:var(--crimson);border-color:var(--crimson);transform:scale(1.5)}
+
+/* ══════════════════════════════════════
+   MARQUEE
+══════════════════════════════════════ */
+.marquee-bar{background:var(--text-dark);padding:.75rem 0;overflow:hidden}
+.marquee-inner{display:inline-flex;gap:2rem;animation:mq 22s linear infinite;white-space:nowrap}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.mqi{font-size:.58rem;letter-spacing:.25em;text-transform:uppercase;color:rgba(255,255,255,.65);display:flex;align-items:center;gap:.7rem}
+.mqi span{width:4px;height:4px;border-radius:50%;background:var(--crimson-light);flex-shrink:0}
+
+/* ══════════════════════════════════════
+   PRODUCT LINEUP (from dentall.html)
+══════════════════════════════════════ */
+#lineup{padding:7rem 5rem;background:var(--offwhite)}
+.lineup-head{text-align:center;margin-bottom:4rem}
+.sec-eye{font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;display:flex;align-items:center;gap:.6rem;font-weight:600;margin-bottom:.8rem}
+.sec-eye::before{content:'';width:22px;height:1.5px}
+.eye-rose{color:var(--rose)}.eye-rose::before{background:var(--rose)}
+.eye-teal{color:var(--teal-deep)}.eye-teal::before{background:var(--teal-deep)}
+.eye-crim{color:var(--crimson)}.eye-crim::before{background:var(--crimson)}
+.sec-title-main{font-family:var(--serif);font-size:2.6rem;font-weight:700;line-height:1.2;margin-bottom:1rem}
+.sec-title-main em{font-style:italic;color:var(--crimson)}
+.lineup-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+
+.variant-card{border-radius:20px;overflow:hidden;transition:transform .4s,box-shadow .4s;position:relative;background:#fff}
+.variant-card:hover{transform:translateY(-10px)}
+.vc-img-area{padding:3rem 2rem 2rem;display:flex;flex-direction:column;align-items:center;position:relative;min-height:380px;justify-content:center}
+.vc-rose .vc-img-area{background:linear-gradient(160deg,#fce4ec,#f8bbd0)}
+.vc-rose{box-shadow:0 8px 40px rgba(194,24,91,.12)}
+.vc-rose:hover{box-shadow:0 20px 60px rgba(194,24,91,.22)}
+.vc-teal .vc-img-area{background:linear-gradient(160deg,#e0f7fa,#b2ebf2)}
+.vc-teal{box-shadow:0 8px 40px rgba(0,172,193,.12)}
+.vc-teal:hover{box-shadow:0 20px 60px rgba(0,172,193,.22)}
+.vc-teal2 .vc-img-area{background:linear-gradient(160deg,#b2ebf2,#80deea)}
+.vc-teal2{box-shadow:0 8px 40px rgba(0,150,136,.12)}
+.vc-teal2:hover{box-shadow:0 20px 60px rgba(0,150,136,.22)}
+.vc-product-img{width:160px;object-fit:contain;filter:drop-shadow(0 12px 30px rgba(0,0,0,.18));transition:transform .5s;border-radius:8px}
+.variant-card:hover .vc-product-img{transform:scale(1.06) rotate(-2deg)}
+.vc-badge{position:absolute;top:12px;right:12px;background:rgba(255,255,255,.85);backdrop-filter:blur(6px);border-radius:20px;padding:.3rem .8rem;font-size:.52rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.vc-badge.rose-b{color:var(--rose-deep)}
+.vc-badge.teal-b{color:var(--teal-deep)}
+.vc-badge.new-b{background:var(--rose);color:#fff}
+.vc-info{background:#fff;padding:1.5rem}
+.vc-for{font-size:.55rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mid);margin-bottom:.4rem;font-weight:500}
+.vc-name{font-family:var(--serif);font-size:1.2rem;font-weight:700;color:var(--text-dark);margin-bottom:.3rem}
+.vc-sub{font-size:.65rem;color:var(--mid);margin-bottom:.9rem;line-height:1.6}
+.vc-chips{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:1rem}
+.chip{font-size:.5rem;letter-spacing:.1em;text-transform:uppercase;padding:.22rem .6rem;border-radius:20px;font-weight:500}
+.chip-r{background:var(--rose-pale);color:var(--rose-deep)}
+.chip-t{background:var(--teal-pale);color:var(--teal-deep)}
+.vc-footer{display:flex;justify-content:space-between;align-items:center}
+.vc-price{font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--text-dark)}
+.vc-price small{font-size:.75rem;font-family:var(--sans);color:var(--mid);text-decoration:line-through;margin-right:.3rem}
+.vc-add{border:none;border-radius:8px;padding:.6rem 1.2rem;font-family:var(--sans);font-size:.6rem;font-weight:500;letter-spacing:.15em;text-transform:uppercase;cursor:none;transition:all .3s;display:flex;align-items:center;gap:.4rem}
+.add-rose{background:var(--rose);color:#fff}.add-rose:hover{background:var(--rose-deep)}
+.add-teal{background:var(--teal);color:#fff}.add-teal:hover{background:var(--teal-deep)}
+
+/* ══════════════════════════════════════
+   HYGIENE CAP SECTION (from dentall.html)
+══════════════════════════════════════ */
+#capsection{padding:7rem 5rem;background:var(--text-dark);position:relative;overflow:hidden}
+#capsection::before{content:'';position:absolute;top:-100px;left:-100px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(200,16,46,.07) 0%,transparent 70%)}
+#capsection::after{content:'';position:absolute;bottom:-80px;right:-80px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(0,172,193,.07) 0%,transparent 70%)}
+.cap-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;position:relative;z-index:1}
+.cap-visual{display:flex;justify-content:center;align-items:center;position:relative}
+.cap-stage{position:relative;width:320px;height:480px}
+.stage-brush{width:200px;position:absolute;left:50%;transform:translateX(-50%);top:60px;filter:drop-shadow(0 20px 50px rgba(0,0,0,.5));animation:stagefloat 5s ease-in-out infinite}
+@keyframes stagefloat{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-14px)}}
+.stage-cap{position:absolute;left:50%;transform:translateX(-50%);top:18px;z-index:10;animation:capSlide 4s ease-in-out infinite}
+@keyframes capSlide{
+  0%{top:18px;opacity:1}30%{top:18px;opacity:1}
+  45%{top:-30px;opacity:.2}55%{top:-30px;opacity:.2}
+  70%{top:18px;opacity:1}100%{top:18px;opacity:1}
+}
+.stage-cap-svg{width:110px;filter:drop-shadow(0 8px 24px rgba(200,16,46,.4))}
+.germ{position:absolute;border-radius:50%;animation:germAnim 4s ease-in-out infinite;pointer-events:none}
+.g1{width:8px;height:8px;background:rgba(255,80,80,.5);top:50px;right:65px;animation-delay:-1.5s}
+.g2{width:6px;height:6px;background:rgba(255,200,50,.5);top:36px;left:72px;animation-delay:-2.2s}
+.g3{width:10px;height:10px;background:rgba(255,80,80,.4);top:72px;left:58px;animation-delay:-3s}
+.g4{width:5px;height:5px;background:rgba(255,200,80,.6);top:44px;right:82px;animation-delay:-.8s}
+@keyframes germAnim{0%,35%,100%{opacity:0;transform:scale(0)}45%,60%{opacity:1;transform:scale(1)}70%{opacity:0;transform:scale(0) translate(20px,-20px)}}
+.cap-status{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:rgba(255,255,255,.07);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.1);border-radius:30px;padding:.5rem 1.2rem;display:flex;align-items:center;gap:.6rem;white-space:nowrap}
+.status-dot{width:8px;height:8px;border-radius:50%;animation:statusPulse 4s ease-in-out infinite}
+@keyframes statusPulse{0%,30%,70%,100%{background:#00C9A7;box-shadow:0 0 0 3px rgba(0,201,167,.3)}45%,60%{background:#ff5555;box-shadow:0 0 0 3px rgba(255,85,85,.3)}}
+.status-text{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;animation:statusTxt 4s ease-in-out infinite}
+@keyframes statusTxt{0%,30%,70%,100%{color:rgba(0,201,167,.9)}45%,60%{color:rgba(255,130,130,.9)}}
+.cap-content .sec-title-main{color:#fff}
+.cap-desc{font-size:.78rem;line-height:2;color:rgba(255,255,255,.5);margin:1rem 0 2rem}
+.cap-stats{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.cstat{border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:1.3rem;transition:border-color .3s}
+.cstat:hover{border-color:rgba(200,16,46,.3)}
+.cstat-val{font-family:var(--serif);font-size:2rem;font-weight:700;color:var(--crimson-light);margin-bottom:.2rem}
+.cstat-label{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.4)}
+.cap-features{margin-top:2rem;display:flex;flex-direction:column;gap:.8rem}
+.capf{display:flex;align-items:flex-start;gap:.8rem;padding:.9rem;border:1px solid rgba(255,255,255,.06);border-radius:8px;transition:border-color .3s,background .3s}
+.capf:hover{border-color:rgba(200,16,46,.2);background:rgba(200,16,46,.04)}
+.capf-dot{width:8px;height:8px;border-radius:50%;background:var(--crimson-light);flex-shrink:0;margin-top:3px}
+.capf-info h4{font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-bottom:.2rem}
+.capf-info p{font-size:.68rem;line-height:1.7;color:rgba(255,255,255,.4)}
+
+/* ══════════════════════════════════════
+   FEATURES GRID (from landing_page)
+══════════════════════════════════════ */
+#features-grid{padding:7rem 5rem;background:var(--offwhite);border-top:1px solid var(--mid-gray)}
+.section-label{font-size:.65rem;letter-spacing:.3em;text-transform:uppercase;color:var(--crimson);font-weight:600;margin-bottom:.8rem}
+.section-title{font-family:var(--serif);font-size:clamp(2rem,3.5vw,3rem);font-weight:700;color:var(--text-dark);margin-bottom:3.5rem;max-width:500px;line-height:1.2}
+.section-title em{color:var(--crimson);font-style:italic}
+.features-inner{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.5px;background:var(--mid-gray);border:1.5px solid var(--mid-gray)}
+.feat-card{background:var(--white);padding:2.8rem 2.2rem;opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s;position:relative;overflow:hidden}
+.feat-card::before{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--crimson);transition:width .4s}
+.feat-card:hover::before{width:100%}
+.feat-card.visible{opacity:1;transform:translateY(0)}
+.feat-num{font-family:var(--serif);font-size:3.5rem;font-weight:700;color:rgba(200,16,46,.08);line-height:1;margin-bottom:1rem}
+.feat-icon{font-size:1.4rem;margin-bottom:.8rem}
+.feat-title{font-size:.97rem;font-weight:600;color:var(--text-dark);margin-bottom:.6rem;letter-spacing:.02em}
+.feat-text{font-size:.82rem;color:var(--text-mid);line-height:1.7;font-weight:300}
+
+/* ══════════════════════════════════════
+   WHO IS IT FOR (from dentall.html)
+══════════════════════════════════════ */
+#who{padding:7rem 5rem;background:var(--light-gray)}
+.who-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:3.5rem}
+.who-card{background:#fff;border-radius:16px;padding:1.8rem 1.4rem;text-align:center;border:1px solid var(--border);transition:all .4s;position:relative;overflow:hidden}
+.who-card::before{content:'';position:absolute;inset:0;border-radius:16px;opacity:0;transition:opacity .4s}
+.wc-rose::before{background:linear-gradient(135deg,rgba(252,228,236,.6),transparent)}
+.wc-teal::before{background:linear-gradient(135deg,rgba(224,247,250,.6),transparent)}
+.who-card:hover{transform:translateY(-8px);box-shadow:0 20px 60px rgba(0,0,0,.1)}
+.who-card:hover::before{opacity:1}
+.who-card:hover.wc-rose{border-color:rgba(200,16,46,.2)}
+.who-card:hover.wc-teal{border-color:rgba(0,172,193,.2)}
+.wc-icon{width:60px;height:60px;border-radius:50%;margin:0 auto 1rem;display:flex;align-items:center;justify-content:center;font-size:1.6rem}
+.wc-icon-rose{background:var(--rose-pale)}.wc-icon-teal{background:var(--teal-pale)}
+.wc-name{font-family:var(--serif);font-size:1rem;font-weight:700;color:var(--text-dark);margin-bottom:.4rem}
+.wc-desc{font-size:.67rem;line-height:1.8;color:var(--mid)}
+.wc-tag{margin-top:.8rem;display:inline-block;font-size:.5rem;letter-spacing:.12em;text-transform:uppercase;border-radius:20px;padding:.25rem .7rem;font-weight:600}
+.tag-rose{background:var(--rose-pale);color:var(--rose-deep)}
+.tag-teal{background:var(--teal-pale);color:var(--teal-deep)}
+
+/* ══════════════════════════════════════
+   SOCIAL PROOF (from landing_page)
+══════════════════════════════════════ */
+#social{padding:7rem 5rem;background:var(--white);text-align:center}
+.reviews-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.5rem;max-width:1100px;margin:0 auto 4rem}
+.review-card{background:var(--offwhite);border:1px solid var(--mid-gray);padding:2rem;text-align:left;opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s;position:relative}
+.review-card::before{content:'\201C';position:absolute;top:1.2rem;right:1.5rem;font-family:var(--serif);font-size:3rem;color:var(--crimson);opacity:.2;line-height:1}
+.review-card.visible{opacity:1;transform:translateY(0)}
+.stars{color:var(--gold);font-size:.85rem;margin-bottom:.8rem;letter-spacing:.05em}
+.review-text{font-size:.84rem;color:var(--text-mid);line-height:1.75;margin-bottom:1.2rem;font-weight:300}
+.review-author{font-size:.78rem;color:var(--text-dark);font-weight:600;letter-spacing:.05em}
+.stats-row{display:flex;justify-content:center;gap:6rem;margin-top:1rem;padding-top:3rem;border-top:1px solid var(--mid-gray)}
+.stat{text-align:center}
+.stat-num{font-family:var(--serif);font-size:3.2rem;font-weight:700;color:var(--crimson);line-height:1.1}
+.stat-label{font-size:.72rem;color:var(--text-light);letter-spacing:.12em;text-transform:uppercase;margin-top:.3rem}
+
+/* ══════════════════════════════════════
+   ORDER SECTION (from landing_page)
+══════════════════════════════════════ */
+#order{
+  padding:7rem 5rem;
+  display:grid;grid-template-columns:1fr 1fr;gap:5rem;
+  align-items:start;
+  background:var(--crimson-pale);
+  border-top:1px solid rgba(200,16,46,.12);
+}
+.order-title{font-family:var(--serif);font-size:clamp(2rem,3.5vw,3.5rem);font-weight:700;color:var(--text-dark);line-height:1.1;margin-bottom:1.2rem}
+.order-title em{color:var(--crimson);font-style:italic}
+.order-desc{font-size:.9rem;color:var(--text-mid);line-height:1.8;margin-bottom:2rem;font-weight:300}
+.price-row{display:flex;align-items:baseline;gap:1rem;margin-bottom:1.5rem}
+.price-main{font-family:var(--serif);font-size:3.2rem;color:var(--crimson);font-weight:700}
+.price-old{font-size:1.1rem;color:var(--text-light);text-decoration:line-through}
+.price-badge{background:var(--crimson);color:#fff;font-size:.68rem;font-weight:600;letter-spacing:.1em;padding:.3rem .7rem;text-transform:uppercase;border-radius:2px;align-self:flex-start;margin-top:.6rem}
+.includes{margin-bottom:2rem}
+.include-item{display:flex;align-items:center;gap:.8rem;font-size:.84rem;color:var(--text-mid);padding:.6rem 0;border-bottom:1px solid rgba(200,16,46,.1)}
+.check{color:var(--crimson);font-size:.82rem;font-weight:700}
+.form-card{background:var(--white);border:1px solid var(--mid-gray);padding:2.5rem;box-shadow:0 4px 30px rgba(0,0,0,.06)}
+.form-title{font-family:var(--serif);font-size:1.5rem;color:var(--text-dark);margin-bottom:1.8rem}
+.field{margin-bottom:1.1rem}
+.field label{display:block;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--text-light);margin-bottom:.5rem;font-weight:600}
+.field input{width:100%;background:var(--offwhite);border:1px solid var(--mid-gray);color:var(--text-dark);padding:.75rem 1rem;font-family:var(--sans);font-size:.88rem;outline:none;transition:border-color .3s,box-shadow .3s;border-radius:2px}
+.field input:focus{border-color:var(--crimson);box-shadow:0 0 0 3px rgba(200,16,46,.08)}
+.field input::placeholder{color:var(--text-light)}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.qty-selector{display:flex;align-items:center}
+.qty-btn{background:var(--light-gray);border:1px solid var(--mid-gray);color:var(--text-dark);width:40px;height:44px;font-size:1.2rem;cursor:none;transition:background .2s;display:flex;align-items:center;justify-content:center}
+.qty-btn:hover{background:var(--crimson-pale);color:var(--crimson)}
+#qty-val{background:var(--offwhite);border:1px solid var(--mid-gray);border-left:none;border-right:none;color:var(--text-dark);width:50px;height:44px;text-align:center;font-size:.95rem;font-family:var(--sans)}
+.order-total{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--mid-gray);padding-top:1.2rem;margin-top:1.2rem}
+.total-label{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-light);font-weight:600}
+.total-price{font-family:var(--serif);font-size:1.9rem;color:var(--crimson);font-weight:700}
+.submit-btn{width:100%;margin-top:1.5rem;background:var(--crimson);color:#fff;border:none;padding:1.1rem;font-family:var(--sans);font-size:.9rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;cursor:none;transition:all .3s;position:relative;overflow:hidden;border-radius:2px}
+.submit-btn:hover{background:var(--crimson-dark);transform:translateY(-1px);box-shadow:0 10px 28px rgba(200,16,46,.28)}
+.trust-badges{display:flex;gap:1.5rem;margin-top:1.1rem;justify-content:center}
+.trust-b{font-size:.68rem;color:var(--text-light);letter-spacing:.06em}
+.trust-b span{color:var(--crimson);margin-right:.2rem}
+
+/* ══════════════════════════════════════
+   FOOTER (from landing_page)
+══════════════════════════════════════ */
+footer{border-top:1px solid var(--mid-gray);padding:2.5rem 5rem;display:flex;justify-content:space-between;align-items:center;background:var(--white)}
+.footer-logo{font-family:var(--serif);font-size:1.2rem;color:var(--crimson);letter-spacing:.08em;font-weight:700}
+.footer-copy{font-size:.73rem;color:var(--text-light)}
+.footer-links{display:flex;gap:2rem}
+.footer-links a{font-size:.73rem;color:var(--text-light);text-decoration:none;transition:color .3s}
+.footer-links a:hover{color:var(--crimson)}
+
+/* ══════════════════════════════════════
+   CART DRAWER (from dentall.html)
+══════════════════════════════════════ */
+.veil{position:fixed;inset:0;background:rgba(17,17,24,.55);z-index:600;opacity:0;pointer-events:none;transition:opacity .35s;backdrop-filter:blur(4px)}
+.veil.open{opacity:1;pointer-events:all}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:400px;background:#fff;z-index:601;transform:translateX(100%);transition:transform .4s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column}
+.drawer.open{transform:translateX(0)}
+.dr-head{display:flex;justify-content:space-between;align-items:center;padding:1.5rem 2rem;border-bottom:1px solid var(--border)}
+.dr-title{font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--text-dark)}
+.dr-close{background:none;border:none;cursor:none;font-size:1.1rem;color:var(--mid);transition:color .2s}
+.dr-close:hover{color:var(--text-dark)}
+.dr-items{flex:1;overflow-y:auto;padding:1.5rem 2rem}
+.dr-empty{text-align:center;padding:3rem 0;font-family:var(--serif);font-style:italic;color:var(--mid);font-size:1rem}
+.ci{display:flex;gap:1rem;padding:1.2rem 0;border-bottom:1px solid var(--border)}
+.ci-thumb{width:64px;height:80px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;overflow:hidden}
+.ci-thumb img{width:100%;height:100%;object-fit:contain}
+.ci-body{flex:1}
+.ci-name{font-family:var(--serif);font-size:.95rem;font-weight:700;color:var(--text-dark);margin-bottom:.15rem}
+.ci-price{font-size:.72rem;color:var(--mid)}
+.ci-acts{display:flex;align-items:center;gap:.5rem;margin-top:.5rem}
+.qw{display:flex;align-items:center;gap:.3rem;border:1px solid var(--border);border-radius:6px;padding:.2rem .5rem}
+.qb{background:none;border:none;cursor:none;color:var(--mid);font-size:.9rem;transition:color .2s;line-height:1}
+.qb:hover{color:var(--crimson)}
+.qn{font-size:.78rem;min-width:20px;text-align:center;color:var(--text-dark)}
+.ci-rm{background:none;border:none;cursor:none;font-size:.6rem;letter-spacing:.1em;color:var(--mid);text-transform:uppercase;margin-left:auto;transition:color .2s}
+.ci-rm:hover{color:#e53935}
+.dr-foot{padding:1.5rem 2rem;border-top:1px solid var(--border)}
+.dr-tot{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem}
+.dr-tot-l{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mid)}
+.dr-tot-v{font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--text-dark)}
+.dr-checkout{width:100%;background:var(--crimson);color:#fff;border:none;padding:1rem;border-radius:4px;font-family:var(--sans);font-size:.65rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;cursor:none;transition:background .3s}
+.dr-checkout:hover{background:var(--crimson-dark)}
+
+/* TOAST */
+#toast{position:fixed;bottom:2rem;left:50%;transform:translateX(-50%) translateY(100px);background:var(--crimson);color:#fff;padding:1rem 2rem;font-weight:500;font-size:.9rem;z-index:999;transition:transform .4s cubic-bezier(.34,1.56,.64,1);white-space:nowrap;border-radius:4px;box-shadow:0 8px 24px rgba(200,16,46,.3)}
+#toast.show{transform:translateX(-50%) translateY(0)}
+#cart-toast{position:fixed;bottom:2rem;left:50%;transform:translateX(-50%) translateY(80px);background:var(--text-dark);color:#fff;padding:.75rem 1.8rem;border-radius:40px;font-size:.68rem;letter-spacing:.1em;z-index:700;transition:transform .4s cubic-bezier(.34,1.56,.64,1);display:flex;align-items:center;gap:.6rem;white-space:nowrap;border:1px solid rgba(200,16,46,.25)}
+#cart-toast.show{transform:translateX(-50%) translateY(0)}
+
+/* SCROLL REVEAL */
+.rv{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s ease}
+.rl{opacity:0;transform:translateX(-36px);transition:opacity .8s ease,transform .8s ease}
+.rr{opacity:0;transform:translateX(36px);transition:opacity .8s ease,transform .8s ease}
+.rv.in,.rl.in,.rr.in{opacity:1;transform:none}
+.sg>*{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}
+.sg.in>*:nth-child(1){opacity:1;transform:none;transition-delay:.05s}
+.sg.in>*:nth-child(2){opacity:1;transform:none;transition-delay:.15s}
+.sg.in>*:nth-child(3){opacity:1;transform:none;transition-delay:.25s}
+.sg.in>*:nth-child(4){opacity:1;transform:none;transition-delay:.35s}
+</style>
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<div id="toast">✓ Order placed! We'll contact you within 24 hours.</div>
+<div id="cart-toast"><span style="width:18px;height:18px;border-radius:50%;background:var(--crimson);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.6rem;font-weight:700;flex-shrink:0">✓</span><span id="cartToastMsg">Added to cart</span></div>
+
+<!-- CART DRAWER -->
+<div class="veil" id="veil" onclick="closeCart()"></div>
+<div class="drawer" id="drawer">
+  <div class="dr-head"><h3 class="dr-title">Your Cart</h3><button class="dr-close" onclick="closeCart()">✕</button></div>
+  <div class="dr-items" id="drItems"><p class="dr-empty">Your cart is empty.</p></div>
+  <div class="dr-foot">
+    <div class="dr-tot"><span class="dr-tot-l">Total</span><span class="dr-tot-v" id="drTot">₹0</span></div>
+    <button class="dr-checkout">Proceed to Checkout →</button>
+  </div>
+</div>
+
+<!-- PROGRESS DOTS -->
+<div id="progress-dots">
+  <div class="dot active"></div>
+  <div class="dot"></div>
+  <div class="dot"></div>
+  <div class="dot"></div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">DENTALL</div>
+  <div class="nav-links-wrap">
+    <a href="#scroll-stage">Features</a>
+    <a href="#lineup">Products</a>
+    <a href="#social">Reviews</a>
+    <!--<a href="#order">Order</a>
+    <button class="nav-cart-btn" onclick="openCart()">Cart <span class="c-badge" id="cb">0</span></button>
+    <button class="nav-cta" onclick="document.getElementById('order').scrollIntoView({behavior:'smooth'})">Order Now</button>-->
+  </div>
+</nav>
+
+<!-- ══ SECTION 1: HERO (floating brush) ══ -->
+<section id="hero">
+  <div class="hero-bg-shape"></div>
+  <div class="hero-content">
+    <div class="hero-tag">Cardiac &amp; Diabetic Care · German Design</div>
+    <h1 class="hero-h1">Brush with<br><em>Confidence</em><br>Every Day.</h1>
+    <p class="hero-sub">DENTALL Super Soft — the first brush engineered for cardiac patients, diabetics, braces wearers, and every sensitive mouth. Comes with a hygienic travel cap.</p>
+    <div class="hero-ctas">
+      <button class="btn-primary" onclick="document.getElementById('order').scrollIntoView({behavior:'smooth'})">Order Yours — ₹499</button>
+      <button class="btn-ghost" onclick="document.getElementById('scroll-stage').scrollIntoView({behavior:'smooth'})">Explore Anatomy</button>
+    </div>
+  </div>
+  <div class="hero-image-wrap">
+    <img src="F:\jmi\brush.png" alt="DENTALL Super Soft Toothbrush" class="hero-img"/>
+    <div class="hero-badge">
+      <div class="badge-icon">🦷</div>
+      <div>
+        <div class="badge-label">Dentist Rating</div>
+        <div class="badge-val">★★★★★ 4.9 / 5.0</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">Scroll to explore</div>
+</section>
+
+<!-- ══ SECTION 2: 3D SCROLL ANATOMY ══ -->
+<section id="scroll-stage">
+  <div id="sticky-canvas">
+    <div id="brush-scene">
+      <div id="brush-wrapper">
+        <img id="brush-img" src="F:\jmi\brush.png" alt="DENTALL Toothbrush"/>
+        <!-- Highlight rings -->
+        <div class="img-highlight" id="ring-head"
+          style="width:86px;height:86px;top:3%;left:50%;transform:translate(-50%,0);"></div>
+        <div class="img-highlight" id="ring-body"
+          style="width:100px;height:100px;top:44%;left:50%;transform:translate(-50%,-50%);"></div>
+        <div class="img-highlight" id="ring-handle"
+          style="width:86px;height:86px;bottom:7%;left:50%;transform:translate(-50%,0);"></div>
+      </div>
+
+      <!-- Phase label -->
+      <div id="phase-label">
+        <div class="pl-step">Part 01</div>
+        <div class="pl-name">The Bristle Head</div>
+      </div>
+
+      <!-- Feature panels — HEAD -->
+      <div class="feature-panel right" id="fp-head" style="top:15%">
+        <div class="fp-line"></div>
+        <div class="fp-tag">01 — Bristle Head</div>
+        <div class="fp-title">Ultra-Soft Dual Bristles</div>
+        <div class="fp-desc">Outer ring of ultra-fine 0.01mm filaments gentle enough for cardiac patients on blood thinners — inner core of firmer bristles cleans every surface thoroughly.</div>
+      </div>
+      <div class="feature-panel left" id="fp-head2" style="top:40%">
+        <div class="fp-line"></div>
+        <div class="fp-tag">01b — Braces Reach</div>
+        <div class="fp-title">Bracket-Navigating Tip</div>
+        <div class="fp-desc">Tapered head slides under orthodontic archwires. Chevron-cut bristle tips dislodge plaque around every bracket — 42% more effective than standard brushes.</div>
+      </div>
+
+      <!-- Feature panels — BODY -->
+      <div class="feature-panel left" id="fp-body" style="top:28%">
+        <div class="fp-line"></div>
+        <div class="fp-tag">02 — Ergonomic Handle</div>
+        <div class="fp-title">Precision Grip Zone</div>
+        <div class="fp-desc">Dual-material soft-touch grip contoured to the hand. The red TPE inlay provides non-slip control at every angle — ideal for patients with limited dexterity.</div>
+      </div>
+      <div class="feature-panel right" id="fp-body2" style="top:52%">
+        <div class="fp-line"></div>
+        <div class="fp-tag">02b — Anti-Bacterial</div>
+        <div class="fp-title">Medical-Grade Build</div>
+        <div class="fp-desc">Medical-grade polypropylene frame inhibits bacteria build-up between bristle tufts. ISO 9001 certified manufacturing — tested for consistent bristle density and alignment.</div>
+      </div>
+
+      <!-- Feature panels — HANDLE -->
+      <div class="feature-panel right" id="fp-handle" style="top:38%">
+        <div class="fp-line"></div>
+        <div class="fp-tag">03 — DENTALL Logo</div>
+        <div class="fp-title">Certified &amp; Trusted</div>
+        <div class="fp-desc">BPA-free, food-safe PP handle certified by 11+ doctors. The DENTALL brand is a promise — clinically recommended for cardiac and diabetic patients across India.</div>
+      </div>
+      <div class="feature-panel left" id="fp-handle2" style="top:58%">
+        <div class="fp-line"></div>
+        <div class="fp-tag">03b — Hygiene Cap</div>
+        <div class="fp-title">Hermetic Snap Cap</div>
+        <div class="fp-desc">Every DENTALL brush ships with an airtight polypropylene hygiene cap. Blocks 99.6% of bathroom aerosol bacteria. Micro-vents allow bristle drying to prevent mould.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-bar">
+  <div class="marquee-inner">
+    <span class="mqi">DENTALL Super Soft<span></span></span>
+    <span class="mqi">Cardiac & Diabetic Safe<span></span></span>
+    <span class="mqi">German Design<span></span></span>
+    <span class="mqi">Hygiene Cap Included<span></span></span>
+    <span class="mqi">Doctor Recommended<span></span></span>
+    <span class="mqi">Braces Compatible<span></span></span>
+    <span class="mqi">Free Shipping ₹499+<span></span></span>
+    <span class="mqi">Brooks & Meadows · Pondicherry<span></span></span>
+    <span class="mqi">DENTALL Super Soft<span></span></span>
+    <span class="mqi">Cardiac & Diabetic Safe<span></span></span>
+    <span class="mqi">German Design<span></span></span>
+    <span class="mqi">Hygiene Cap Included<span></span></span>
+    <span class="mqi">Doctor Recommended<span></span></span>
+    <span class="mqi">Braces Compatible<span></span></span>
+    <span class="mqi">Free Shipping ₹499+<span></span></span>
+    <span class="mqi">Brooks & Meadows · Pondicherry<span></span></span>
+  </div>
+</div>
+
+<!-- PRODUCT LINEUP -->
+<section id="lineup">
+  <div class="lineup-head rv">
+    <p class="sec-eye eye-crim" style="justify-content:center">Our Range</p>
+    <h2 class="sec-title-main" style="text-align:center">Choose Your <em>Super Soft</em></h2>
+    <p style="font-size:.76rem;color:var(--mid);text-align:center;margin-top:.5rem;max-width:500px;margin-left:auto;margin-right:auto">Three variants, one promise — the most gentle, hygienic, and effective brush you've ever used.</p>
+  </div>
+  <div class="lineup-grid sg" id="lineupGrid">
+    <div class="variant-card vc-rose">
+      <div class="vc-img-area">
+        <span class="vc-badge rose-b">Bestseller</span>
+        <img class="vc-product-img" src="F:\jmi\brush.png" alt="DENTALL Super Soft Rose">
+      </div>
+      <div class="vc-info">
+        <p class="vc-for">For Cardiac &amp; Diabetics</p>
+        <h3 class="vc-name">Super Soft — Rose</h3>
+        <p class="vc-sub">Ultra-fine bristles safe for patients on blood thinners. Hygiene cap included for sterile storage.</p>
+        <div class="vc-chips">
+          <span class="chip chip-r">Cardiac Safe</span>
+          <span class="chip chip-r">Diabetic</span>
+          <span class="chip chip-r">Cap Included</span>
+          <span class="chip chip-r">German Design</span>
+        </div>
+        <div class="vc-footer">
+          <div class="vc-price"><small>₹299</small>₹199</div>
+          <button class="vc-add add-rose" onclick="addCart('Super Soft Rose (Cardiac)',199,'/mnt/user-data/uploads/1777133853511_image.png')">Add +</button>
+        </div>
+      </div>
+    </div>
+    <div class="variant-card vc-teal">
+      <div class="vc-img-area">
+        <span class="vc-badge new-b">For Children</span>
+        <img class="vc-product-img" src="F:\jmi\brush.png" alt="DENTALL Super Soft Teal Children">
+      </div>
+      <div class="vc-info">
+        <p class="vc-for">For Children &amp; Diabetics</p>
+        <h3 class="vc-name">Super Soft — Teal</h3>
+        <p class="vc-sub">Gentle enough for children's tender gums. Perfect for diabetic patients needing maximum softness.</p>
+        <div class="vc-chips">
+          <span class="chip chip-t">Children Safe</span>
+          <span class="chip chip-t">Diabetic</span>
+          <span class="chip chip-t">Cap Included</span>
+          <span class="chip chip-t">German Design</span>
+        </div>
+        <div class="vc-footer">
+          <div class="vc-price"><small>₹249</small>₹179</div>
+          <button class="vc-add add-teal" onclick="addCart('Super Soft Teal (Children)',179,'F:\jmi\brush.png')">Add +</button>
+        </div>
+      </div>
+    </div>
+    <div class="variant-card vc-teal2">
+      <div class="vc-img-area">
+        <span class="vc-badge teal-b">Ortho Pick</span>
+        <img class="vc-product-img" src="F:\jmi\brush.png" alt="DENTALL Super Soft Teal Pro">
+      </div>
+      <div class="vc-info">
+        <p class="vc-for">For Cardiac &amp; Diabetics</p>
+        <h3 class="vc-name">Super Soft — Teal Pro</h3>
+        <p class="vc-sub">Doctor's first choice for cardiac patients. Unique bristle blend for gum health and thorough cleaning.</p>
+        <div class="vc-chips">
+          <span class="chip chip-t">Cardiac Safe</span>
+          <span class="chip chip-t">Braces OK</span>
+          <span class="chip chip-t">Cap Included</span>
+          <span class="chip chip-t">German Design</span>
+        </div>
+        <div class="vc-footer">
+          <div class="vc-price"><small>₹279</small>₹199</div>
+          <button class="vc-add add-teal" onclick="addCart('Super Soft Teal Pro (Cardiac)',199,'F:\jmi\brush.png')">Add +</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HYGIENE CAP SHOWCASE -->
+<section id="capsection">
+  <div class="cap-grid">
+    <div class="cap-visual rl">
+      <div class="cap-stage">
+        <div class="germ g1"></div><div class="germ g2"></div>
+        <div class="germ g3"></div><div class="germ g4"></div>
+        <img class="stage-brush" src="F:\jmi\brush.png" alt="DENTALL with Hygiene Cap">
+        <div class="stage-cap">
+          <svg class="stage-cap-svg" viewBox="0 0 110 44" fill="none">
+            <rect x="2" y="2" width="106" height="40" rx="18" fill="url(#cg)"/>
+            <rect x="8" y="8" width="94" height="10" rx="5" fill="rgba(255,255,255,.25)"/>
+            <text x="55" y="32" text-anchor="middle" font-family="Outfit" font-size="8" fill="rgba(255,255,255,.65)" letter-spacing="2" font-weight="500">HYGIENE CAP</text>
+            <defs>
+              <linearGradient id="cg" x1="2" y1="2" x2="108" y2="42" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#E84060"/>
+                <stop offset="100%" stop-color="#9B0B22"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="cap-status">
+          <div class="status-dot"></div>
+          <span class="status-text">Cap On — 99.6% Protected</span>
+        </div>
+      </div>
+    </div>
+    <div class="cap-content rr">
+      <p class="sec-eye" style="color:rgba(232,64,96,.8)"><span style="width:22px;height:1.5px;background:rgba(232,64,96,.8);display:inline-block;margin-right:.6rem"></span>The Hygiene Cap</p>
+      <h2 class="sec-title-main">Your Brush Stays<br><em style="color:var(--crimson-light);font-style:italic">Germ-Free.</em></h2>
+      <p class="cap-desc">Every flush sends bacteria 6 feet into the air, landing on unprotected toothbrushes. DENTALL Super Soft includes a snap-fit hygiene cap — essential for cardiac patients, hospital stays, and travel.</p>
+      <div class="cap-stats">
+        <div class="cstat"><div class="cstat-val">99.6%</div><div class="cstat-label">Aerosol Blocked</div></div>
+        <div class="cstat"><div class="cstat-val">6ft</div><div class="cstat-label">Bacteria Travel Zone</div></div>
+        <div class="cstat"><div class="cstat-val">100%</div><div class="cstat-label">Included Free</div></div>
+        <div class="cstat"><div class="cstat-val">BPA<br style="line-height:.4">Free</div><div class="cstat-label">Food-Safe Grade</div></div>
+      </div>
+      <div class="cap-features">
+        <div class="capf"><div class="capf-dot"></div><div class="capf-info"><h4>Hermetic Snap Seal</h4><p>Precision-fit cap clicks firmly onto the brush head, blocking airborne bacteria and moisture between uses.</p></div></div>
+        <div class="capf"><div class="capf-dot"></div><div class="capf-info"><h4>Micro-Ventilation Holes</h4><p>Tiny air channels allow bristles to dry naturally — preventing mould growth inside the cap.</p></div></div>
+        <div class="capf"><div class="capf-dot"></div><div class="capf-info"><h4>Travel &amp; Hospital Ready</h4><p>Ideal for hospital stays, travel, and shared bathrooms. Essential for immune-compromised patients.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES GRID -->
+<section id="features-grid">
+  <div class="section-label">What sets us apart</div>
+  <div class="section-title">Engineered for <em>every tooth</em>, every day.</div>
+  <div class="features-inner">
+    <div class="feat-card"><div class="feat-num">01</div><div class="feat-icon">🫀</div><div class="feat-title">Cardiac Safe Design</div><div class="feat-text">Ultra-fine 0.01mm Tynex filaments prevent gum micro-trauma. Safe for patients on Warfarin, Aspirin, or any anticoagulant medication.</div></div>
+    <div class="feat-card"><div class="feat-num">02</div><div class="feat-icon">✋</div><div class="feat-title">Ergonomic Red Grip</div><div class="feat-text">Dual-material TPE inlay provides non-slip control. Reduces wrist strain — designed with occupational therapists for limited-dexterity patients.</div></div>
+    <div class="feat-card"><div class="feat-num">03</div><div class="feat-icon">🛡️</div><div class="feat-title">Hygiene Cap Included</div><div class="feat-text">Snap-fit polypropylene cap seals the bristle head hermetically. Micro-ventilation allows drying. Blocks 99.6% of bathroom aerosol contamination.</div></div>
+    <div class="feat-card"><div class="feat-num">04</div><div class="feat-icon">🔗</div><div class="feat-title">Braces Compatible</div><div class="feat-text">Tapered head and chevron-cut bristles navigate orthodontic brackets and archwires, removing up to 42% more plaque vs standard brushes.</div></div>
+    <div class="feat-card"><div class="feat-num">05</div><div class="feat-icon">🩺</div><div class="feat-title">Doctor Recommended</div><div class="feat-text">Clinically tested and recommended by 11+ dental professionals for cardiac, diabetic, and orthodontic patients across India.</div></div>
+    <div class="feat-card"><div class="feat-num">06</div><div class="feat-icon">🏆</div><div class="feat-title">German Design Standard</div><div class="feat-text">Manufactured by Schiffer &amp; Menezes India Pvt Ltd under rigorous German quality standards. ISO certified bristle density and alignment.</div></div>
+  </div>
+</section>
+
+<!-- WHO IS IT FOR -->
+<section id="who">
+  <div class="rv" style="text-align:center">
+    <p class="sec-eye eye-teal" style="justify-content:center">Made For Everyone</p>
+    <h2 class="sec-title-main" style="text-align:center">Who Uses <em>DENTALL?</em></h2>
+  </div>
+  <div class="who-grid sg" id="whog">
+    <div class="who-card wc-rose"><div class="wc-icon wc-icon-rose">🫀</div><h3 class="wc-name">Cardiac Patients</h3><p class="wc-desc">Blood thinners cause gum bleeding. Our ultra-soft outer ring cleans without triggering haemorrhagic response.</p><span class="wc-tag tag-rose">Blood Thinner Safe</span></div>
+    <div class="who-card wc-teal"><div class="wc-icon wc-icon-teal">💉</div><h3 class="wc-name">Diabetic Patients</h3><p class="wc-desc">Diabetics have higher risk of gum disease. Super Soft bristles clean effectively without irritating vulnerable gum tissue.</p><span class="wc-tag tag-teal">Diabetic Friendly</span></div>
+    <div class="who-card wc-rose"><div class="wc-icon wc-icon-rose">🔗</div><h3 class="wc-name">Braces Wearers</h3><p class="wc-desc">Brackets trap plaque. Our tapered head navigates wires and reaches every bracket surface with superior plaque removal.</p><span class="wc-tag tag-rose">Bracket Friendly</span></div>
+    <div class="who-card wc-teal"><div class="wc-icon wc-icon-teal">👨‍👩‍👧</div><h3 class="wc-name">Everyday Everyone</h3><p class="wc-desc">You don't need a condition to deserve clinical-grade oral care. Every household benefits from hygienic, safe brushing.</p><span class="wc-tag tag-teal">For All Ages</span></div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF -->
+<section id="social">
+  <div class="section-label">Patient voices</div>
+  <div class="section-title">Trusted by <em>40,000+</em> patients</div>
+  <div class="reviews-row">
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <div class="review-text">"After my bypass surgery my doctor told me to find the softest brush possible. DENTALL is the only one that doesn't cause any bleeding at all. Remarkable product."</div>
+      <div class="review-author">Suresh Rajan — Chennai</div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <div class="review-text">"The hygiene cap is what sold me. I love that I can cap it after every use — especially when we travel. My dentist noticed a real improvement in my gum health."</div>
+      <div class="review-author">Priya Menon — Bangalore</div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <div class="review-text">"I'm an orthodontist and I recommend DENTALL to all my braces patients. The head shape genuinely gets around brackets better than anything else I've seen."</div>
+      <div class="review-author">Dr. Kavitha Srinivasan — Puducherry</div>
+    </div>
+  </div>
+  <div class="stats-row">
+    <div class="stat"><div class="stat-num">99.3%</div><div class="stat-label">Plaque removed</div></div>
+    <div class="stat"><div class="stat-num">40K+</div><div class="stat-label">Happy patients</div></div>
+    <div class="stat"><div class="stat-num">4.9</div><div class="stat-label">Average rating</div></div>
+    <div class="stat"><div class="stat-num">11+</div><div class="stat-label">Doctors recommend</div></div>
+  </div>
+</section>
+
+<!-- ORDER 
+<section id="order">
+  <div class="order-left">
+    <div class="section-label">Ready to upgrade?</div>
+    <div class="order-title">The cleanest brush<br>for the <em>most sensitive</em> mouths.</div>
+    <div class="order-desc">Free shipping across India. 30-day return guarantee. Every order includes a hygiene travel cap. Marketed by Brooks &amp; Meadows, Pondicherry.</div>
+    <div class="price-row">
+      <div class="price-main">₹499</div>
+      <div class="price-old">₹699</div>
+      <div class="price-badge">Save 29%</div>
+    </div>
+    <div class="includes">
+      <div class="include-item"><span class="check">✓</span> DENTALL Super Soft toothbrush</div>
+      <div class="include-item"><span class="check">✓</span> Airtight hygiene cap (included free)</div>
+      <div class="include-item"><span class="check">✓</span> Dual-density bristle technology</div>
+      <div class="include-item"><span class="check">✓</span> Cardiac &amp; diabetic safe certified</div>
+      <div class="include-item"><span class="check">✓</span> Free shipping &amp; 30-day returns</div>
+    </div>
+  </div>
+  <div>
+    <div class="form-card">
+      <div class="form-title">Place Your Order</div>
+      <div class="field-row">
+        <div class="field"><label>First Name</label><input type="text" id="fname" placeholder="Arjun"/></div>
+        <div class="field"><label>Last Name</label><input type="text" id="lname" placeholder="Sharma"/></div>
+      </div>
+      <div class="field"><label>Email Address</label><input type="email" id="email" placeholder="arjun@email.com"/></div>
+      <div class="field"><label>Phone Number</label><input type="tel" id="phone" placeholder="+91 98765 43210"/></div>
+      <div class="field"><label>Delivery Address</label><input type="text" id="address" placeholder="Flat no, Street, City, PIN"/></div>
+      <div class="field">
+        <label>Quantity</label>
+        <div class="qty-selector">
+          <button class="qty-btn" onclick="changeQty(-1)">−</button>
+          <input type="text" id="qty-val" value="1" readonly/>
+          <button class="qty-btn" onclick="changeQty(1)">+</button>
+        </div>
+      </div>
+      <div class="order-total">
+        <div class="total-label">Total</div>
+        <div class="total-price" id="total-price">₹499</div>
+      </div>
+      <button class="submit-btn" onclick="placeOrder()">Place Order Now →</button>
+      <div class="trust-badges">
+        <div class="trust-b"><span>🔒</span> Secure</div>
+        <div class="trust-b"><span>🚚</span> Free Delivery</div>
+        <div class="trust-b"><span>↩</span> 30-Day Return</div>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<footer>
+  <div class="footer-logo">DENTALL<sup style="font-size:.5em">®</sup></div>
+  <div class="footer-copy">© 2025 Brooks &amp; Meadows · Pondicherry 605 007 · 94891 27937</div>
+  <div class="footer-links">
+    <a href="#">Privacy</a>
+    <a href="#">Terms</a>
+    <a href="#">Contact</a>
+  </div>
+</footer>
+
+<script>
+// ── CURSOR
+const cursor=document.getElementById('cursor');
+const ring=document.getElementById('cursor-ring');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{
+  mx=e.clientX;my=e.clientY;
+  cursor.style.left=mx+'px';cursor.style.top=my+'px';
+  ring.style.left=mx+'px';ring.style.top=my+'px';
+});
+document.querySelectorAll('button,a,input').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{cursor.style.width='18px';cursor.style.height='18px'});
+  el.addEventListener('mouseleave',()=>{cursor.style.width='10px';cursor.style.height='10px'});
+});
+
+// ── CART
+let cart=[];
+function openCart(){document.getElementById('veil').classList.add('open');document.getElementById('drawer').classList.add('open')}
+function closeCart(){document.getElementById('veil').classList.remove('open');document.getElementById('drawer').classList.remove('open')}
+function addCart(name,price,img){
+  const ex=cart.find(i=>i.name===name);
+  if(ex)ex.qty++;else cart.push({name,price,qty:1,img});
+  renderCart();showCartToast('Added — '+name);openCart();
+}
+function renderCart(){
+  const tot=cart.reduce((s,i)=>s+i.price*i.qty,0);
+  document.getElementById('drTot').textContent='₹'+tot.toLocaleString('en-IN');
+  document.getElementById('cb').textContent=cart.reduce((s,i)=>s+i.qty,0);
+  const c=document.getElementById('drItems');
+  if(!cart.length){c.innerHTML='<p class="dr-empty">Your cart is empty.</p>';return}
+  c.innerHTML=cart.map((it,i)=>`
+    <div class="ci">
+      <div class="ci-thumb" style="background:#fce4ec">
+        <img src="${it.img}" alt="${it.name}">
+      </div>
+      <div class="ci-body">
+        <div class="ci-name">${it.name}</div>
+        <div class="ci-price">₹${it.price.toLocaleString('en-IN')} each</div>
+        <div class="ci-acts">
+          <div class="qw">
+            <button class="qb" onclick="chQ(${i},-1)">−</button>
+            <span class="qn">${it.qty}</span>
+            <button class="qb" onclick="chQ(${i},1)">+</button>
+          </div>
+          <button class="ci-rm" onclick="rmIt(${i})">Remove</button>
+        </div>
+      </div>
+    </div>`).join('');
+}
+function chQ(i,d){cart[i].qty+=d;if(cart[i].qty<=0)cart.splice(i,1);renderCart()}
+function rmIt(i){cart.splice(i,1);renderCart()}
+function showCartToast(msg){
+  document.getElementById('cartToastMsg').textContent=msg;
+  const t=document.getElementById('cart-toast');t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),2600);
+}
+
+// ── SCROLL STAGE (3D brush anatomy)
+const scrollStage=document.getElementById('scroll-stage');
+const brushWrapper=document.getElementById('brush-wrapper');
+const phaseLabel=document.getElementById('phase-label');
+const phaseLabelStep=phaseLabel.querySelector('.pl-step');
+const phaseLabelName=phaseLabel.querySelector('.pl-name');
+const dots=document.querySelectorAll('.dot');
+const ringHead=document.getElementById('ring-head');
+const ringBody=document.getElementById('ring-body');
+const ringHandle=document.getElementById('ring-handle');
+
+const PHASES=[
+  {name:'Brush Overview',step:'Introducing'},
+  {name:'The Bristle Head',step:'Part 01'},
+  {name:'The Grip Body',step:'Part 02'},
+  {name:'The Handle Base',step:'Part 03'},
+];
+function lerp(a,b,t){return a+(b-a)*t}
+function clamp(v,mn,mx){return Math.max(mn,Math.min(mx,v))}
+function easeInOut(t){return t<.5?2*t*t:-1+(4-2*t)*t}
+function showFeatures(ids){
+  document.querySelectorAll('.feature-panel').forEach(p=>p.classList.remove('visible'));
+  ids.forEach(id=>{const el=document.getElementById(id);if(el)el.classList.add('visible')});
+}
+function setRings(h,b,hnd){
+  ringHead.classList.toggle('active',h);
+  ringBody.classList.toggle('active',b);
+  ringHandle.classList.toggle('active',hnd);
+}
+function updatePhaseLabel(phase){
+  if(phase<0||phase>=PHASES.length){phaseLabel.classList.remove('visible');return}
+  phaseLabel.classList.add('visible');
+  phaseLabelStep.textContent=PHASES[phase].step;
+  phaseLabelName.textContent=PHASES[phase].name;
+}
+function updateDot(i){dots.forEach((d,j)=>d.classList.toggle('active',j===i))}
+
+function onScroll(){
+  const stageRect=scrollStage.getBoundingClientRect();
+  const stageH=scrollStage.offsetHeight-window.innerHeight;
+  const scrolled=-stageRect.top;
+  const progress=clamp(scrolled/stageH,0,1);
+  let scale=1,translateY=0,rotation=-6;
+  if(progress<.08){
+    scale=lerp(.85,1.05,easeInOut(progress/.08));
+    rotation=lerp(-10,-6,progress/.08);
+    setRings(false,false,false);showFeatures([]);updatePhaseLabel(-1);updateDot(0);
+  }else if(progress<.18){
+    const t=(progress-.08)/.1;
+    scale=lerp(1.05,2.0,easeInOut(t));
+    translateY=lerp(0,150,easeInOut(t));
+    rotation=lerp(-6,0,t);
+    setRings(false,false,false);showFeatures([]);updatePhaseLabel(-1);updateDot(1);
+  }else if(progress<.35){
+    scale=2.0;translateY=150;rotation=0;
+    setRings(true,false,false);
+    const t=(progress-.18)/.17;
+    if(t>.2)showFeatures(['fp-head','fp-head2']);else showFeatures([]);
+    updatePhaseLabel(1);updateDot(1);
+  }else if(progress<.45){
+    const t=(progress-.35)/.1;
+    scale=lerp(2.0,1.0,easeInOut(t));
+    translateY=lerp(150,0,easeInOut(t));
+    rotation=lerp(0,-4,t);
+    setRings(false,false,false);showFeatures([]);updatePhaseLabel(-1);updateDot(1);
+  }else if(progress<.52){
+    const t=(progress-.45)/.07;
+    scale=lerp(1.0,1.7,easeInOut(t));
+    rotation=lerp(-4,2,t);
+    setRings(false,false,false);showFeatures([]);updatePhaseLabel(-1);updateDot(2);
+  }else if(progress<.70){
+    scale=1.7;rotation=2;
+    setRings(false,true,false);
+    const t=(progress-.52)/.18;
+    if(t>.2)showFeatures(['fp-body','fp-body2']);else showFeatures([]);
+    updatePhaseLabel(2);updateDot(2);
+  }else if(progress<.79){
+    const t=(progress-.70)/.09;
+    scale=lerp(1.7,1.0,easeInOut(t));
+    rotation=lerp(2,-6,t);
+    setRings(false,false,false);showFeatures([]);updatePhaseLabel(-1);updateDot(2);
+  }else if(progress<.87){
+    const t=(progress-.79)/.08;
+    scale=lerp(1.0,2.2,easeInOut(t));
+    translateY=lerp(0,-160,easeInOut(t));
+    rotation=lerp(-6,0,t);
+    setRings(false,false,false);showFeatures([]);updatePhaseLabel(-1);updateDot(3);
+  }else{
+    scale=2.2;translateY=-160;rotation=0;
+    setRings(false,false,true);
+    const t=(progress-.87)/.13;
+    if(t>.2)showFeatures(['fp-handle','fp-handle2']);else showFeatures([]);
+    updatePhaseLabel(3);updateDot(3);
+  }
+  brushWrapper.style.transform=`scale(${scale}) translateY(${translateY}px) rotate(${rotation}deg)`;
+}
+window.addEventListener('scroll',onScroll,{passive:true});
+onScroll();
+
+// ── INTERSECTION OBSERVERS
+const obs=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const delay=e.target.dataset.delay||0;
+      setTimeout(()=>e.target.classList.add('visible'),delay*100);
+    }
+  });
+},{threshold:.15});
+document.querySelectorAll('.feat-card').forEach((el,i)=>{el.dataset.delay=i;obs.observe(el)});
+document.querySelectorAll('.review-card').forEach((el,i)=>{el.dataset.delay=i;obs.observe(el)});
+
+const io=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('in')})},{threshold:.1});
+document.querySelectorAll('.rv,.rl,.rr,.sg').forEach(el=>io.observe(el));
+
+// ── NAV shadow on scroll
+window.addEventListener('scroll',()=>{
+  document.querySelector('nav').style.boxShadow=window.scrollY>60?'0 2px 24px rgba(0,0,0,.08)':'none';
+},{ passive:true });
+
+// ── ORDER FORM
+let qty=1;
+const PRICE=499;
+function changeQty(d){
+  qty=Math.max(1,Math.min(10,qty+d));
+  document.getElementById('qty-val').value=qty;
+  document.getElementById('total-price').textContent='₹'+(qty*PRICE).toLocaleString('en-IN');
+}
+function placeOrder(){
+  const fname=document.getElementById('fname').value.trim();
+  const email=document.getElementById('email').value.trim();
+  const phone=document.getElementById('phone').value.trim();
+  const address=document.getElementById('address').value.trim();
+  if(!fname||!email||!phone||!address){
+    ['fname','email','phone','address'].forEach(id=>{
+      const el=document.getElementById(id);
+      if(!el.value.trim())el.style.borderColor='#C8102E';
+      else el.style.borderColor='';
+    });
+    return;
+  }
+  const toast=document.getElementById('toast');
+  toast.classList.add('show');
+  setTimeout(()=>toast.classList.remove('show'),4000);
+  ['fname','lname','email','phone','address'].forEach(id=>document.getElementById(id).value='');
+  qty=1;document.getElementById('qty-val').value=1;
+  document.getElementById('total-price').textContent='₹499';
+}
+</script>
+</body>
+</html>
